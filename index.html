@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0d0f">
+  <title>Para ti — en mi lenguaje</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="hero">
+    <div class="cursor-blink">_</div>
+    <h1 class="title">
+      <span class="comment">// Para quien llena mi código de sentido</span>
+    </h1>
+    <p class="subtitle">Una declaración en mi lenguaje</p>
+  </header>
+
+  <main>
+    <section class="block code-block">
+      <div class="line-numbers">1<br>2<br>3<br>4<br>5<br>6<br>7</div>
+      <div class="code-content">
+        <p><span class="keyword">const</span> <span class="var">miVida</span> = <span class="string">"antes de ti"</span>;</p>
+        <p><span class="keyword">const</span> <span class="var">miVida</span> = <span class="string">"contigo"</span>; <span class="comment">// overwrite: la única que importa</span></p>
+        <p class="empty"></p>
+        <p><span class="keyword">function</span> <span class="func">decirTeAmo</span>() {</p>
+        <p>  <span class="keyword">return</span> <span class="string">"infinito"</span>;</p>
+        <p>}</p>
+      </div>
+    </section>
+
+    <section class="block quote-block">
+      <p class="quote">No eres un bug en mi vida. Eres la función que hace que todo compile.</p>
+    </section>
+
+    <section class="block funciones-game">
+      <h2 class="funciones-title">Ejecuta mis disculpas</h2>
+      <p class="funciones-desc">Cada función es algo que quiero decirte. Haz clic en <strong>Ejecutar</strong>.</p>
+
+      <article class="funcion-card" data-funcion="pedirPerdon">
+        <div class="funcion-code">
+          <span class="keyword">function</span> <span class="func">pedirPerdon</span>() {<br>
+          &nbsp;&nbsp;<span class="keyword">return</span> <span class="string">"..."</span>;<br>
+          }
+        </div>
+        <button type="button" class="btn-ejecutar">Ejecutar</button>
+        <div class="funcion-output" aria-live="polite"></div>
+      </article>
+
+      <article class="funcion-card" data-funcion="reconocerErrores">
+        <div class="funcion-code">
+          <span class="keyword">function</span> <span class="func">reconocerErrores</span>() {<br>
+          &nbsp;&nbsp;<span class="keyword">return</span> <span class="string">"..."</span>;<br>
+          }
+        </div>
+        <button type="button" class="btn-ejecutar">Ejecutar</button>
+        <div class="funcion-output" aria-live="polite"></div>
+      </article>
+
+      <article class="funcion-card" data-funcion="prometerCambio">
+        <div class="funcion-code">
+          <span class="keyword">function</span> <span class="func">prometerCambio</span>() {<br>
+          &nbsp;&nbsp;<span class="keyword">return</span> <span class="string">"..."</span>;<br>
+          }
+        </div>
+        <button type="button" class="btn-ejecutar">Ejecutar</button>
+        <div class="funcion-output" aria-live="polite"></div>
+      </article>
+
+      <article class="funcion-card" data-funcion="lucharPorNosotros">
+        <div class="funcion-code">
+          <span class="keyword">function</span> <span class="func">lucharPorNosotros</span>() {<br>
+          &nbsp;&nbsp;<span class="keyword">return</span> <span class="string">"..."</span>;<br>
+          }
+        </div>
+        <button type="button" class="btn-ejecutar">Ejecutar</button>
+        <div class="funcion-output" aria-live="polite"></div>
+      </article>
+
+      <article class="funcion-card funcion-card-especial" data-funcion="mostrarCorazon">
+        <div class="funcion-code">
+          <span class="keyword">function</span> <span class="func">mostrar</span>() {<br>
+          &nbsp;&nbsp;<span class="comment">// dibuja un corazón con nosotros dentro</span><br>
+          &nbsp;&nbsp;<span class="keyword">return</span> <span class="string">"&lt;3"</span>;<br>
+          }
+        </div>
+        <button type="button" class="btn-ejecutar">Ejecutar</button>
+        <div class="funcion-output" aria-live="polite"></div>
+      </article>
+    </section>
+
+    <section class="block code-block">
+      <div class="line-numbers">1<br>2<br>3<br>4<br>5</div>
+      <div class="code-content">
+        <p><span class="keyword">while</span> (<span class="var">corazon</span>.<span class="func">late</span>()) {</p>
+        <p>  <span class="var">pensamiento</span> = <span class="string">"te extraño"</span>;</p>
+        <p>  <span class="var">esperanza</span> = <span class="string">"volver a estar juntos"</span>;</p>
+        <p>}</p>
+      </div>
+    </section>
+
+    <section class="block message-block">
+      <h2>En palabras de humano</h2>
+      <p>Te amo. Te necesito en mi vida. Esto no es código, es lo que siento cada día. Espero que cuando leas esto, quiero que sepas que mi corazón sigue compilando solo para ti.</p>
+    </section>
+
+    <section class="block code-block">
+      <div class="line-numbers">1<br>2<br>3</div>
+      <div class="code-content">
+        <p><span class="comment">// TODO: arreglar el bug "vivir sin ti"</span></p>
+        <p><span class="comment">// Solución propuesta: volver a intentarlo juntos.</span></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p><span class="bracket">&#60;/3</span> con todo mi código</p>
+    </footer>
+  </main>
+
+  <div class="overlay-corazon" id="overlayCorazon" aria-hidden="true">
+    <canvas class="fuegos-canvas" id="fuegosCanvas"></canvas>
+    <div class="overlay-content" id="overlayContent">
+      <div class="overlay-foto-wrap" id="overlayFotoWrap">
+        <div class="corazon-contenedor">
+          <div class="corazon-formando" id="corazonFormando">
+            <div class="corazon-foto activa" style="background-image: url('Nosotros.jpg');"></div>
+            <div class="corazon-foto" style="background-image: url('favory.jpg');"></div>
+            <div class="corazon-foto" style="background-image: url('pantalla.jpg');"></div>
+          </div>
+        </div>
+      </div>
+      <div class="overlay-mensaje-wrap">
+        <p class="overlay-mensaje" id="overlayMensaje" aria-live="polite"><span id="mensajeTexto"></span><span class="mensaje-cursor" id="mensajeCursor" aria-hidden="true">|</span></p>
+      </div>
+    </div>
+    <button type="button" class="cerrar-corazon" id="cerrarCorazon" aria-label="Cerrar">×</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
